@@ -8,7 +8,8 @@ Inheritance allows a class to inherit properties and methods from another class.
 
 Overloading:
 Overloading = same name but different signature
-[![alt](url)](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fmedium.com%2Fnerd-for-tech%2Fc-interview-01-oop-virtual-polymorphism-204d8d466087&ved=0CBYQjRxqFwoTCPintdWBoZQDFQAAAAAdAAAAABAG&opi=89978449)
+![alt](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fmedium.com%2Fnerd-for-tech%2Fc-interview-01-oop-virtual-polymorphism-204d8d466087&ved=0CBYQjRxqFwoTCPintdWBoZQDFQAAAAAdAAAAABAG&opi=89978449)
+
 Example:
 point p1;
 point p2(2,9);
